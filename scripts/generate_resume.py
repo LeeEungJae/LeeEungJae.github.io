@@ -24,7 +24,7 @@ from reportlab.platypus import (
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "output" / "pdf" / "LeeEungJae_Resume.pdf"
-WEB_COPY = ROOT / "assets" / "LeeEungJae_Resume.pdf"
+WEB_COPY = ROOT / "public" / "assets" / "LeeEungJae_Resume.pdf"
 
 FONT_REGULAR = "/System/Library/Fonts/Supplemental/AppleGothic.ttf"
 FONT_BOLD = "/System/Library/Fonts/Supplemental/AppleGothic.ttf"
